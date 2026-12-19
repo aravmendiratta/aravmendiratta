@@ -166,21 +166,6 @@ I am a Computer Science Master's student at the **University of Freiburg** build
 
 ---
 
-## GitHub Activity & Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aravmendiratta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravmendiratta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=aravmendiratta&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakLabel=A78BFA" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aravmendiratta&theme=tokyo-night&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=06b6d4&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
-</div>
-
 <!-- Aesthetic Gradient Wave Footer -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:6d28d9,70:312e81,100:0d1117&height=120&section=footer" width="100%" alt="Footer Wave" />
