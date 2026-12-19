@@ -1,13 +1,16 @@
-<!-- Animated Wave Header -->
+<!-- Aesthetic Gradient Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=210&section=header&text=Arav%20Mendiratta&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Agents%20%26%20Ontologies%20%C2%B7%20Computational%20Biology&descAlignY=60&descSize=18" width="100%" alt="Arav Mendiratta Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:312e81,65:6d28d9,100:06b6d4&height=220&section=header&text=Arav%20Mendiratta&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20Agents%20%26%20Ontologies%20%C2%B7%20Computational%20Biology&descAlignY=63&descSize=18" width="100%" alt="Arav Mendiratta Header" />
 </div>
 
-<!-- Animated Typing Tagline -->
+<!-- Static Tagline -->
 <div align="center">
-  <a href="https://github.com/aravmendiratta">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=false&width=680&height=42&lines=Freiburg+%26+D%C3%BCsseldorf%2C+Germany;Master's+Thesis+%40+MHP+%E2%80%93+A+Porsche+Company;Bioinformatics+Research+Assistant+%40+Uniklinik+Freiburg;Ex-Capgemini" alt="Typing SVG" />
-  </a>
+  <p>
+    <strong>Freiburg &amp; Düsseldorf, Germany</strong> &nbsp;·&nbsp;
+    Master's Thesis @ <strong>MHP – A Porsche Company</strong><br/>
+    Bioinformatics Research Assistant @ <strong>Uniklinik Freiburg</strong> &nbsp;·&nbsp;
+    <strong>Ex-Capgemini</strong>
+  </p>
 </div>
 
 <br/>
@@ -15,10 +18,8 @@
 <!-- Social & Profile Badges -->
 <div align="center">
   <a href="https://linkedin.com/in/aravmendiratta"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://aravmendiratta.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=githubpages&logoColor=00D4FF" alt="Portfolio" /></a>
+  <a href="https://aravmendiratta.github.io"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:arav.mendiratta1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://pypi.org/project/gene-edit-check/"><img src="https://img.shields.io/pypi/v/gene-edit-check?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20%7C%20gene-edit-check&color=1f7a68" alt="PyPI gene-edit-check" /></a>
-  <img src="https://komarev.com/ghpvc/?username=aravmendiratta&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 <br/>
@@ -168,19 +169,19 @@ I am a Computer Science Master's student at the **University of Freiburg** build
 ## GitHub Activity & Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aravmendiratta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=1f6feb&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravmendiratta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aravmendiratta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravmendiratta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=aravmendiratta&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=aravmendiratta&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakLabel=A78BFA" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aravmendiratta&theme=tokyo-night&bg_color=0d1117&color=00d4ff&line=1f6feb&point=00d4ff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aravmendiratta&theme=tokyo-night&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=06b6d4&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 </div>
 
-<!-- Animated Wave Footer -->
+<!-- Aesthetic Gradient Wave Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:6d28d9,70:312e81,100:0d1117&height=120&section=footer" width="100%" alt="Footer Wave" />
 </div>
