@@ -1,6 +1,6 @@
 <!-- Aesthetic Gradient Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:312e81,65:6d28d9,100:06b6d4&height=220&section=header&text=Arav%20Mendiratta&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20Agents%20%26%20Ontologies%20%C2%B7%20Computational%20Biology&descAlignY=63&descSize=18" width="100%" alt="Arav Mendiratta Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:312e81,65:6d28d9,100:06b6d4&height=220&section=header&text=Arav%20Mendiratta&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20Agents%20%C2%B7%20Ontologies%20%C2%B7%20Computational%20Biology&descAlignY=63&descSize=18" width="100%" alt="Arav Mendiratta Header" />
 </div>
 
 <!-- Static Tagline -->
